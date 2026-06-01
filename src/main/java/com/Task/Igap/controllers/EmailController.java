@@ -32,7 +32,7 @@ public class EmailController {
 		EmailResponse  response = emailService.sendEmail(emailRequest);
 		
 		return ResponseEntity.ok(response);
-	}
+	} 
 	
 	@PostMapping("/verify-email-otp")
 	public LoginResponse LoginResponse(@Valid @RequestBody VerifyEmailOtpDto verifyEmailOtpDto) {
